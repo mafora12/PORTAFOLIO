@@ -10,7 +10,7 @@
     <script>
       document.documentElement.classList.add("js");
       try {
-        if (localStorage.getItem("lang") === "es") document.documentElement.classList.add("is-translating");
+        if (localStorage.getItem("lang") !== "en") document.documentElement.classList.add("is-translating");
       } catch (e) {}
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />

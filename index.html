@@ -12,7 +12,7 @@
     <script>
       document.documentElement.classList.add("js");
       try {
-        if (localStorage.getItem("lang") === "es") document.documentElement.classList.add("is-translating");
+        if (localStorage.getItem("lang") !== "en") document.documentElement.classList.add("is-translating");
       } catch (e) {}
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -27,6 +27,7 @@
     <link rel="stylesheet" href="assets/css/home.css" />
     <script src="assets/js/i18n-es.js" defer></script>
     <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/sakura.js" type="module"></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -87,7 +88,7 @@
     <main id="main">
       <!-- Hero — quién soy y qué hago -->
       <section class="container hero" aria-label="Intro">
-        <div class="hero__stage" data-parallax>
+        <div class="hero__stage" data-parallax data-sakura>
           <h1 class="hero__name">
             <span class="hero__first" data-reveal data-depth style="--depth: -6">Mariana</span>
             <span class="hero__last" data-reveal data-depth style="--depth: -6; --i: 2">Florez</span>

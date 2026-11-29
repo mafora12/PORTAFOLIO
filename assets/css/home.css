@@ -98,6 +98,46 @@
   white-space: nowrap;
 }
 
+/* Cerezo 3D (sakura.js): detrás del nombre, a la izquierda, sin capturar el mouse */
+.sakura__tree {
+  position: absolute;
+  z-index: 0;
+  left: -2%;
+  top: -14%;
+  width: 46%;
+  height: 128%;
+  pointer-events: none;
+  opacity: 0.9;
+  animation: sakura-in 1.6s var(--ease-out) 0.3s backwards;
+}
+
+/* Partículas de los pétalos: capa fija sobre toda la página, debajo del menú y del cursor */
+.sakura__particles {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+@keyframes sakura-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 899px) {
+  .sakura__tree {
+    left: auto;
+    right: -14%;
+    top: -4%;
+    width: 78%;
+    height: 340px;
+    opacity: 0.55;
+  }
+}
+
 /* En español "diseñadora de producto" es más largo: se achica para no montarse sobre la foto */
 @media (min-width: 900px) {
   html[lang="es"] .hero__role {

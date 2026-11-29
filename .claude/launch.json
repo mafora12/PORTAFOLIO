@@ -4,7 +4,22 @@
     {
       "name": "portafolio",
       "runtimeExecutable": "C:\\Users\\MARIANA\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
-      "runtimeArgs": ["-m", "http.server", "8000", "--bind", "127.0.0.1"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8000",
+        "--bind",
+        "127.0.0.1"
+      ],
+      "port": 8000
+    },
+    {
+      "name": "portafolio-mac",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /private/tmp/claude-501/-Volumes-KINGSTON-Mariana-PORTAFOLIO/2dabb556-bf06-47e2-8054-a71fb5b233d8/scratchpad/site && exec python3 -m http.server 8000 --bind 127.0.0.1"
+      ],
       "port": 8000
     }
   ]

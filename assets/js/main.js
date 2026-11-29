@@ -17,8 +17,8 @@
     "app-portafolio": "assets/img/cases/app-portafolio/components.webp",
   };
 
-  // Idioma: inglés por defecto; el español se guarda en localStorage y se aplica antes de
-  // partir el texto en palabras/letras para las animaciones
+  // Idioma: español por defecto; el inglés se guarda en localStorage. La traducción se aplica
+  // antes de partir el texto en palabras/letras para las animaciones
   const lang = readLang();
   const dict = lang === "es" && window.I18N_ES ? window.I18N_ES : null;
   const t = (s) => (dict ? translateString(s, dict) : s);
@@ -41,9 +41,9 @@
 
   function readLang() {
     try {
-      return localStorage.getItem("lang") === "es" ? "es" : "en";
+      return localStorage.getItem("lang") === "en" ? "en" : "es";
     } catch (e) {
-      return "en";
+      return "es";
     }
   }
 
@@ -92,7 +92,7 @@
       group.className = `lang ${extraClass}`;
       group.setAttribute("role", "group");
       group.setAttribute("aria-label", t("Language"));
-      ["en", "es"].forEach((code, i) => {
+      ["es", "en"].forEach((code, i) => {
         if (i) group.append(Object.assign(document.createElement("span"), { textContent: "/", ariaHidden: "true" }));
         const btn = document.createElement("button");
         btn.type = "button";
